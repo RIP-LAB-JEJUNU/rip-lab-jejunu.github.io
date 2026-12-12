@@ -2,12 +2,15 @@
 
 Rare & Invisible Physics Laboratory (RIP Lab), Department of Physics, Jeju National University.
 
-## How to Deploy on GitHub Pages
-1. Create a new public repository named `<your-github-username>.github.io` (or any repository name).
-2. Upload `index.html` to the root of the repository (`Add file` -> `Upload files` -> `Commit changes`).
-3. If using a custom repository name (not `.github.io`), go to **Settings > Pages**, select `main` branch under **Build and deployment**, and click **Save**.
-4. Your site will be live within 1–2 minutes!
+Live site: https://rip-lab-jejunu.github.io/
 
-## How to Update Content
-- **New Publications:** Open `index.html` in GitHub (click the pencil icon ✏️ to edit directly in the browser), find `const PUBLICATIONS = [`, and add a new entry at the top of the list.
-- **New Members or Presentations:** Edit the corresponding HTML section in `index.html` and click **Commit changes**.
+## Structure
+- `index.html` — the entire site (single static page; Tailwind via CDN, no build step)
+- `images/` — member photos, experiment images, social-share thumbnail (`og-image.png`)
+- `sitemap.xml`, `robots.txt`, `google9bcac740758ccd7d.html` — search-engine files (do not remove or rename)
+
+## Deployment
+GitHub Pages serves the root of the `main` branch; pushing to `main` publishes the site.
+
+## Local preview
+`python3 -m http.server 8000`, then open http://localhost:8000/
